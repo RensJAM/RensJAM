@@ -4,4 +4,4 @@ I'm Rens, a hobby software developer who loves building projects and learning ne
 
 # My Skills
 
-[![My Skills](https://skillicons.dev/icons?i=c,cpp,java,python,linux,arch)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cpp,c,java,python,linux,arch)](https://skillicons.dev)
